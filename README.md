@@ -21,6 +21,6 @@ This frontend communicates with the backend API:\
 Backend Repository: https://github.com/endevium/scholarzone-backend
 
 ## Related Repositories
-Backend: https://github.com/endevium/scholarzone-backend
-Mobile: https://github.com/endevium/scholarzone-mobile
+Backend: https://github.com/endevium/scholarzone-backend \
+Mobile: https://github.com/endevium/scholarzone-mobile \
 AI Module: https://github.com/endevium/scholarzone-ai
